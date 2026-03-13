@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoPot - Maceta Inteligente</title>
+    <link rel="stylesheet" href="estilos.css">
+    <meta name="viewport" content="width=device-widt, initial-scale:1.0">
+    <link rel="icon" type="image/x-icon" href="./Imagen/ecopot.PNG">
+</head>
+<body>
+
+    <header>
+        <h1>🌱 EcoPot</h1>
+        <p>Maceta Inteligente para el Cuidado de Plantas</p>
+        <img src="./Imagen/frase.PNG" width="200px" height="50px">
+    </header>
+
+    <nav>
+        <a href="#descripcion">Proyecto</a>
+        <a href="#funcionamiento">Funcionamiento</a>
+        <a href="#componentes">Componentes</a>
+        <a href="#impacto">Impacto Ambiental</a>
+        <a href="#proceso">Imagenes Proyecto</a>
+        <a href="#redes">Redes</a>
+    </nav>
+
+    <section id="descripcion">
+        <h2>¿Qué es EcoPot?</h2>
+        <p>
+            EcoPot es una maceta inteligente impresa en 3D que cuida automáticamente una planta
+            mediante sensores de humedad del suelo y temperatura ambiental. El sistema está
+            controlado por un microcontrolador Arduino, activando el riego cuando la planta lo necesita.
+        </p>
+        <p>
+            Este dispositivo no solo automatiza el mantenimiento diario, sino que optimiza el recurso hidrico al suministrar la cantidad exacta de agua que se requiere. EcoPot se se presenta como una solucion sostenible y escalable, idel para poder integrar la naturaleza en espacios urbanos sin riesgo de descuido por falta de tiempo o experiencia.
+        </p>
+        <p>
+            Este proyecto fue desarrollado con fines educativos y ambientales, promoviendo el uso
+            responsable del agua y el aprendizaje tecnológico.
+        </p>
+    </section>
+
+    <section id="funcionamiento">
+        <h2>¿Cómo funciona EcoPot?</h2>
+        <p>
+            EcoPot utiliza un Arduino que recibe datos de sensores de humedad y temperatura.
+            Cuando la humedad del suelo es baja, el sistema activa una mini bomba de agua
+            mediante un relé para regar la planta automáticamente. 
+        </p>
+        <p>
+             El funcionamiento de EcoPot se basa en un cliclo de monitoreo constante y toma de desiciones automatizada. El arduino Uno actua como el cerebro del sistema, procesando en tiempo real las señales del sensor YL-69 y el de temperatura. Cuando la humedad se cae por debajo del umbral optimo, el microcontrolador envia señales al relè, que actua como un interrumtor electronico para encender la mini bomba.</p>
+        <p>
+            La información se muestra en una pantalla LCD, permitiendo conocer el estado de la planta
+            en tiempo real.
+        </p>
+    </section>
+
+    <section id="componentes">
+        <h2>Componentes Principales</h2>
+        <ul>
+            <li>Arduino UNO R3</li>
+            <p></p>
+            <img src="./Imagen/arduino.PNG">
+            <p></p>
+            <li>Sensor de humedad del suelo YL-69</li>
+            <p></p>
+            <img src="./Imagen/sensor humedad.PNG">
+            <p></p>
+            <li>Sensor de temperatura</li>
+            <p></p>
+            <img src="./Imagen/sensor temperatura.PNG">
+            <p></p>
+            <li>Pantalla LCD con interfaz I2C</li>
+            <p></p>
+            <img src="./Imagen/pantallalcd.PNG">
+            <p></p>
+            <li>Relé de un canal 5V</li>
+            <p></p>
+            <img src="./Imagen/rele.PNG">
+            <p></p>
+            <li>Mini bomba de agua</li>
+            <p></p>
+            <img src="./Imagen/bomba de agua.PNG">
+            <p></p>
+            <li>Maceta impresa en 3D</li>
+            <p></p>
+            <img src="./Imagen/maceta.PNG">
+            <p></p>
+            <li>Mangueras</li>
+            <p></p>
+            <img src="./Imagen/manguera.PNG">
+            <p></p>
+            <li>Cables</li>
+            <p></p>
+            <img src="./Imagen/cable1.PNG">
+            <img src="./Imagen/cable cobre.PNG">
+            <p></p>
+            <li>Panel Solar</li>
+            <p></p>
+            <img src="./Imagen/panel.PNG" >
+        </ul>
+    </section>
+
+    <section id="impacto">
+        <h2>🌎 Importancia Ambiental</h2>
+        <p>
+            EcoPot contribuye al uso resposable del agua al evitar el riego excesivo o que es innecesario. Gracias a su sitema automatico, la planta recibe solo el agua que necesita, promoviendo practicas sostenibles y ecologicas.
+        </p>
+        <p>
+            El proyecto promueve un consumo hidrico inteligente, eliminando el desperdicio al suministrar la dosis exacta de agua que la planta requiere. Al integrar una pantalla solar, el sistema opera con energia 100% renovable, reduciendo la huella de carbono del despositivo. Ademas, su estructura de la maceta fabricada mediante la impresion 3D fomenta el uso de materiales biodegradables, consolidandose como una solucion tecnologica alineada con los obetivos de desarollo sostenible y el cuidado del medio ambiente.
+        </p>
+    </section>
+    <section id="proceso">
+        <h2>Imagenes del Proyecto</h2>
+        <img src="./Imagen/1.PNG">
+        <img src="./Imagen/2.PNG">
+        <img src="./Imagen/3.PNG">
+        <img src="./Imagen/4.PNG">
+        <img src="./Imagen/5.PNG">
+        <img src="./Imagen/6.PNG" width="200px" height="200px">
+        <img src="./Imagen/7.jfif" width="200px" height="200px">
+        <p></p>
+        <p></p>
+        <p>Aqui un pequeño video:</p>
+        <p></p>
+        <video width="640" height="360" controls>
+            <source src="./Videos/video1.mp4">
+    </section>
+
+    <section id="redes">
+        <h2>📲 Redes Sociales del Proyecto</h2>
+        <div class="redes">
+            <a href="https://www.facebook.com/share/1K46hJoViD/?mibextid=wwXIfr" target="_blank">Facebook</a>
+            <a href="https://www.instagram.com/eco_pot7" target="_blank">Instagram (@eco_pot7)</a>
+            <a href="https://www.youtube.com/@ProyectoOpenhouse" target="_blank">YouTube - Proyecto Open House</a>
+        </div>
+    </section>
+
+    
+
+</body>
+</html>
